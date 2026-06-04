@@ -1,2 +1,2 @@
-# infract_cyber_intern
+# Infotact Cyber Security Intern
 2 Months Internship.
